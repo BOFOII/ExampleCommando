@@ -1,0 +1,6 @@
+name: ExampleCommando
+main: com.bofoiii.examplecommando.ExampleCommando
+version: 1.0.0
+api: "3.0.0"
+author: bofoiii
+description: Example plugin for commando library
